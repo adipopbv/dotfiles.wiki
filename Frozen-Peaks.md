@@ -1,4 +1,4 @@
-<h1 align="center"> Frozen Peaks </h1>
+<h1 align="center"> Frozen Peaks (frozen-peaks) </h1>
 
 ## Screenshots
 
