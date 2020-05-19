@@ -2,8 +2,8 @@
 
 ## Screenshots
 
-![screenshot 1](https://ro.pinterest.com/pin/427419820887215055/)
+![screenshot 1](https://i.imgur.com/yKnWzVs.png)
 
-![screenshot 2](https://ro.pinterest.com/pin/427419820887215066/)
+![screenshot 2](https://i.imgur.com/QOBGjHE.png)
 
 
