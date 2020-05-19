@@ -1,4 +1,4 @@
 - [Home](https://github.com/adipopbv/dotfiles/wiki)
 - [Gallery](https://github.com/adipopbv/dotfiles/wiki/Gallery)
 - [Configs](https://github.com/adipopbv/dotfiles/wiki/Configs)
-    - [Frozen Peaks](https://github.com/adipopbv/dotfiles/wikifrozen-peaks)
+    - [Frozen Peaks](https://github.com/adipopbv/dotfiles/wiki/frozen-peaks)
