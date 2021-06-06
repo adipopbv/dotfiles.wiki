@@ -2,3 +2,4 @@
 - [Gallery](https://github.com/adipopbv/dotfiles/wiki/Gallery)
 - [Configs](https://github.com/adipopbv/dotfiles/wiki/Configs)
     - [Frozen Peaks](https://github.com/adipopbv/dotfiles/wiki/frozen-peaks)
+    - [Liquid Amethyst](https://github.com/adipopbv/dotfiles/wiki/liquid-amethyst)
